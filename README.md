@@ -1,4 +1,5 @@
-<h1 align="center">Hey, I'm Horizon 👋</h1>
+<h1 align="center">Hey, I'm Manan Sharma 👋</h1>
+<h1 align="center">aka Horizon</h1>
 <h3 align="center">Developer & Founder of Cloth Savvy</h3>
 
 <p align="center">
