@@ -2,7 +2,7 @@
 <h3 align="center">Developer & Founder of Cloth Savvy</h3>
 
 <p align="center">
-  🎓 Amity University Mohali &nbsp;|&nbsp; 📱 Working on <b>Cloth Savvy</b>.
+  🎓 Amity University Mohali &nbsp;|&nbsp; 📱 Working on <b>Cloth Savvy</b>
 </p>
 
 <p align="center">
